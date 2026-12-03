@@ -3,7 +3,7 @@
 
 ### Date: 12/01/2026
 
-#G##oals for this ###
+### Goals for this Module ###
 
 - [x] Set up Unity for my Road Race digital prototype.
 - [x] Decide how I want to convert my physical game into a digital game.
