@@ -283,7 +283,7 @@ Road Race does not require a network or internet connection to play.
 
 Both players play locally on the same computer.
 #Game Art
-#Key assets, how they are being developed. Intended style.
+##Key assets, how they are being developed. Intended style.
 Road Race uses a simple top-down board-game style.
 
 The main visual assets include:
